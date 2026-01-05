@@ -1,3 +1,5 @@
 [user]
 	name = ullas994534
 	email = ullas.banamagi2@gmail.com
+[safe]
+	directory = /home
